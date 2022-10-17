@@ -1,4 +1,7 @@
-#### Welcome to the Prism-OS wiki!
+### Welcome to the Prism-OS wiki!
+This is a documentation page for Prism's internal libraries and how to use them.
+
+<hr/>
 
 Quick Jump
 - [Binary Loading](javascript:void(0))
