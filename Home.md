@@ -1,6 +1,5 @@
 #### Welcome to the Prism-OS wiki!
 
-```
 Quick Jump
 - [Binary Loading](javascript:void(0))
 - [2D Graphics](javascript:void(0))
@@ -9,4 +8,3 @@ Quick Jump
 - [Kernel](javascript:void(0))
 - [Tools](javascript:void(0))
 - [UI](javascript:void(0))
-```
