@@ -1,10 +1,5 @@
 <hr/>
 
-### Home
-PrismBinary is a library that contains multiple different classes for loading different types of data.
-
-<hr/>
-
 ### Tar/FileType enum
 This enumerator marks all the possible states for a file in the TARFile class.
 
